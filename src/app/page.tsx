@@ -35,10 +35,10 @@ export default function Home() {
             </div>
             <figure className="hero-photo">
               <img
-                src="/images/hero-plans.jpg"
-                alt="Two trade professionals reviewing plans together inside a home under construction"
+                src="/images/hero-estimate-desk.jpg"
+                alt="Architectural floor plan on a wooden desk with a tape measure and pen"
                 width={2400}
-                height={1600}
+                height={1602}
               />
               <figcaption>The estimate is only half the work. The follow-through is the other half.</figcaption>
             </figure>
