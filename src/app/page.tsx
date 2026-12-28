@@ -16,10 +16,7 @@ export default function Home() {
               <p className="eyebrow brass">Dead-Quote Recovery for High-Ticket Trades</p>
               <h1>Turn Dead Estimates Into Booked Jobs.</h1>
               <p className="lede">
-                You already drove out, climbed the roof, and wrote an honest estimate. H1
-                Quote Recovery follows up on the 30- to 90-day quotes that went quiet, for
-                $3M–$25M HVAC, roofing, pool, solar, and commercial electrical contractors.
-                No extra ad spend. Just the second half of the job.
+                You already drove out, took the measurements, and wrote an honest estimate. H1 Quote Recovery follows up on the 30- to 90-day quotes that went quiet, for $3M–$25M HVAC, roofing, pool, solar, and commercial electrical contractors. No extra ad spend. Just the second half of the job, handled by a Navy veteran and corporate jet pilot with a Master&apos;s in Professional Communication.
               </p>
               <div className="hero-actions">
                 <a className="btn btn-brass" href="#contact">
@@ -109,12 +106,12 @@ export default function Home() {
             </figure>
             <div>
               <p className="eyebrow">Why I Built H1 Quote Recovery</p>
-              <h2>The second half of the job deserves the same care as the first.</h2>
+              <h2>Every follow-up should represent your company well, whether the customer buys or not.</h2>
               <div className="story-copy">
                 <p>
                   I was born and raised in Fresno, and I live in Madera. From 2010 to 2018 I
                   served in the US Navy and supervised aircraft carrier flight operations. I
-                  still fly as a private pilot out of Fresno.
+                  still fly as a corporate jet pilot out of Fresno.
                 </p>
                 <p>
                   On a carrier flight deck and in the cockpit, nothing is left half-finished.
@@ -123,7 +120,7 @@ export default function Home() {
                 </p>
                 <p>
                   Great Central Valley trade owners spend real time driving out to homes,
-                  climbing roofs, and writing honest estimates. Then 60–70% of those quotes
+                  taking measurements and calculations, and writing honest estimates. Then 60–70% of those quotes
                   quietly sit untouched, because the team is busy doing the actual work.
                 </p>
                 <p>
@@ -132,7 +129,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="signoff">
-                <p className="signoff-name">US Navy Veteran &amp; Private Pilot</p>
+                <p className="signoff-name">US Navy Veteran &amp; Corporate Jet Pilot</p>
                 <p>
                   <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a>
                 </p>
