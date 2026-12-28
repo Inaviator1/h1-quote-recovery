@@ -33,10 +33,10 @@ export default function Home() {
             </div>
             <figure className="hero-photo">
               <img
-                src="/images/hero-estimate-desk.jpg"
-                alt="Architectural floor plan on a wooden desk with a tape measure and pen"
-                width={2400}
-                height={1602}
+                src="/images/action-measure.jpg"
+                alt="Contractor in work gloves measuring beside a window for an estimate"
+                width={2304}
+                height={1728}
               />
               <figcaption>The estimate is only half the work. The follow-through is the other half.</figcaption>
             </figure>
@@ -56,10 +56,10 @@ export default function Home() {
             </div>
             <figure className="story-photo compact">
               <img
-                src="/images/hvac-condenser.jpg"
-                alt="Residential air conditioning condenser mounted on the exterior wall of a house"
-                width={2400}
-                height={1600}
+                src="/images/action-battery.jpg"
+                alt="Technician installing a home battery below rooftop solar panels"
+                width={2144}
+                height={1340}
               />
             </figure>
           </div>
@@ -180,10 +180,10 @@ export default function Home() {
           </div>
           <figure className="wrap story-photo founder-work">
             <img
-              src="/images/story-roof.jpg"
-              alt="Roofers finishing a residential roof at golden hour"
-              width={2400}
-              height={1600}
+              src="/images/action-roof.jpg"
+              alt="Two roofers installing shingles on a home at golden hour"
+              width={2560}
+              height={1280}
             />
             <figcaption>The work gets finished. The quote should get the same care.</figcaption>
           </figure>
@@ -329,9 +329,6 @@ export default function Home() {
           </div>
           <p>
             <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a>
-          </p>
-          <p className="photo-credit">
-            Photography by Anete Lusina, Erik Mclean, and Elizabeth Tr. Armstrong on Pexels.
           </p>
         </div>
       </footer>
