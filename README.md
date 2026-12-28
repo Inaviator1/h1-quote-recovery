@@ -22,7 +22,7 @@ The site is available at `http://localhost:3000`.
 
 `npm run build` runs `next build` and writes the static site to `out/`.
 
-Pilot requests are emailed to London through FormSubmit. No database is required.
+Pilot requests are emailed to London through Web3Forms. No database is required.
 
 ## Contact
 

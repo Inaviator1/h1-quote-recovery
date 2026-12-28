@@ -9,7 +9,9 @@ import {
 } from "@/lib/pilot-request";
 
 const CONTACT_EMAIL = "london@h1quoterecovery.com";
-const FORMSUBMIT_URL = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
+const WEB3FORMS_URL = "https://api.web3forms.com/submit";
+const WEB3FORMS_ACCESS_KEY = "dd6b8aeb-f386-47a4-89cd-a02a6ae235f3";
+const SUBMIT_TIMEOUT_MS = 15_000;
 
 const EMPTY = {
   name: "",
@@ -21,10 +23,9 @@ const EMPTY = {
   website: "",
 };
 
-function isFormSubmitSuccess(payload: unknown): boolean {
+function isWeb3FormsSuccess(payload: unknown): boolean {
   if (!payload || typeof payload !== "object") return false;
-  const success = (payload as { success?: unknown }).success;
-  return success === true || success === "true";
+  return (payload as { success?: unknown }).success === true;
 }
 
 function buildMailto(data: PilotRequestFields): string {
@@ -72,28 +73,32 @@ export function PilotForm() {
     setErrors({});
 
     setSending(true);
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), SUBMIT_TIMEOUT_MS);
     try {
-      const response = await fetch(FORMSUBMIT_URL, {
+      const response = await fetch(WEB3FORMS_URL, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
         body: JSON.stringify({
-          name: local.data.name,
-          companyName: local.data.companyName,
-          trade: local.data.trade,
-          phone: local.data.phone,
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New H1 pilot request: ${local.data.companyName}`,
+          from_name: "H1 Quote Recovery",
           email: local.data.email,
-          monthlyOpenQuotes: local.data.monthlyOpenQuotes,
-          _subject: `New H1 pilot request: ${local.data.companyName}`,
-          _template: "table",
-          _captcha: false,
-          _replyto: local.data.email,
+          replyto: local.data.email,
+          Name: local.data.name,
+          "Company Name": local.data.companyName,
+          Trade: local.data.trade,
+          Phone: local.data.phone,
+          Email: local.data.email,
+          "Estimated Monthly Open Quotes": local.data.monthlyOpenQuotes,
         }),
+        signal: controller.signal,
       });
       const payload: unknown = await response.json().catch(() => null);
-      if (isFormSubmitSuccess(payload)) {
+      if (isWeb3FormsSuccess(payload)) {
         setSubmitted(true);
         return;
       }
@@ -103,6 +108,7 @@ export function PilotForm() {
       setFormError("We could not send your pilot request. Email London with the details below.");
       setFallbackMailto(buildMailto(local.data));
     } finally {
+      window.clearTimeout(timeoutId);
       setSending(false);
     }
   }
