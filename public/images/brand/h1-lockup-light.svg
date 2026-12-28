@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" fill="none">
+  <g transform="translate(150, 10) scale(0.92)">
+    <polygon points="24,38 56,14 56,82 114,82 132,68 132,160 100,184 100,114 56,114 56,160 24,184" fill="#0F1B2D"/>
+    <polygon points="124,52 178,14 178,116 146,140 146,56 124,56" fill="#C5923E"/>
+    <polygon points="146,154 178,130 178,184 146,184" fill="#C5923E"/>
+  </g>
+  <text x="260" y="232" text-anchor="middle" font-family="Inter, Montserrat, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="4">
+    <tspan fill="#C5923E">H1 </tspan><tspan fill="#0F1B2D">QUOTE RECOVERY</tspan>
+  </text>
+</svg>

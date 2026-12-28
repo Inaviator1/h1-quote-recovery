@@ -1,0 +1,341 @@
+import { PilotForm } from "@/components/PilotForm";
+import { RoiCalculator } from "@/components/RoiCalculator";
+import { ShopBanner } from "@/components/ShopBanner";
+import { SiteHeader } from "@/components/SiteHeader";
+
+export default function Home() {
+  return (
+    <>
+      <SiteHeader />
+      <main id="top">
+        <ShopBanner />
+
+        <section className="hero">
+          <div className="wrap hero-grid">
+            <div>
+              <p className="eyebrow brass">Dead-Quote Recovery for High-Ticket Trades</p>
+              <h1>Turn Dead Estimates Into Booked Jobs.</h1>
+              <p className="lede">
+                You already drove out, climbed the roof, and wrote an honest estimate. H1
+                Quote Recovery follows up on the 30- to 90-day quotes that went quiet, for
+                $3M–$25M HVAC, roofing, pool, solar, and commercial electrical contractors.
+                No extra ad spend. Just the second half of the job.
+              </p>
+              <div className="hero-actions">
+                <a className="btn btn-brass" href="#contact">
+                  Start a 30-Day Pilot
+                </a>
+                <a className="btn btn-ghost" href="mailto:london@h1quoterecovery.com">
+                  Email London
+                </a>
+              </div>
+              <p className="hero-meta">
+                Fresno, Clovis, Madera, Visalia &amp; Bakersfield · Central Valley, CA
+              </p>
+            </div>
+            <figure className="hero-photo">
+              <img
+                src="/images/hero-plans.jpg"
+                alt="Two trade professionals reviewing plans together inside a home under construction"
+                width={2400}
+                height={1600}
+              />
+              <figcaption>The estimate is only half the work. The follow-through is the other half.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section className="section leak" id="the-leak">
+          <div className="wrap leak-grid">
+            <div>
+              <p className="eyebrow">The Leak</p>
+              <h2>Estimates go cold after Day 2. The lead budget does not.</h2>
+              <p className="section-copy">
+                On a high-ticket trade book, $500k or more in estimates can sit unsold in a
+                single month. The homeowner already heard the price. The follow-up stops, and
+                the company keeps paying for the next appointment.
+              </p>
+            </div>
+            <figure className="story-photo compact">
+              <img
+                src="/images/plans-detail.jpg"
+                alt="Hands reviewing a residential floor plan across a wooden table"
+                width={2200}
+                height={1467}
+              />
+            </figure>
+          </div>
+          <div className="wrap">
+            <div className="card-grid">
+              <article className="card">
+                <p className="card-index">01</p>
+                <h3>The second conversation never happens</h3>
+                <p>
+                  After the estimate leaves the driveway, most shops move on to the next
+                  install. By day 30 the quote is treated as lost, even when the job is still
+                  open.
+                </p>
+              </article>
+              <article className="card">
+                <p className="card-index">02</p>
+                <h3>New leads get the money</h3>
+                <p>
+                  Owners keep funding fresh appointments while a month of written estimates
+                  sits in the CRM with no owner, no cadence, and no close date.
+                </p>
+              </article>
+              <article className="card">
+                <p className="card-index">03</p>
+                <h3>Nobody is scored on revival</h3>
+                <p>
+                  The office is measured on booked calls and installs. Dead quotes have no
+                  weekly number, so the leak stays invisible until the month is already short.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="section founder" id="founder-story">
+          <div className="wrap founder-grid">
+            <figure className="founder-portrait">
+              <img
+                src="/images/london-founder.jpg"
+                alt="London Harrah smiling in an aircraft cockpit, wearing a headset"
+                width={1200}
+                height={1555}
+              />
+              <figcaption>London Harrah · Founder, H1 Quote Recovery · Madera &amp; Fresno, CA</figcaption>
+            </figure>
+            <div>
+              <p className="eyebrow">Why I Built H1 Quote Recovery</p>
+              <h2>The second half of the job deserves the same care as the first.</h2>
+              <div className="story-copy">
+                <p>
+                  I was born and raised in Fresno, and I live in Madera. From 2010 to 2018 I
+                  served in the US Navy and supervised aircraft carrier flight operations. I
+                  still fly as a private pilot out of Fresno.
+                </p>
+                <p>
+                  On a carrier flight deck and in the cockpit, nothing is left half-finished.
+                  Follow-through, clear communication, and respect for the people counting on
+                  you are everything.
+                </p>
+                <p>
+                  Great Central Valley trade owners spend real time driving out to homes,
+                  climbing roofs, and writing honest estimates. Then 60–70% of those quotes
+                  quietly sit untouched, because the team is busy doing the actual work.
+                </p>
+                <p>
+                  H1 exists to finish the second half of that job with the same care and
+                  discipline you put into your craft.
+                </p>
+              </div>
+              <div className="signoff">
+                <p className="signoff-name">US Navy Veteran &amp; Private Pilot</p>
+                <p>
+                  <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a>
+                </p>
+                <p className="signoff-legal">A division of Inaviator LLC</p>
+              </div>
+            </div>
+          </div>
+          <figure className="wrap story-photo founder-work">
+            <img
+              src="/images/story-roof.jpg"
+              alt="Roofers finishing a residential roof at golden hour"
+              width={2400}
+              height={1600}
+            />
+            <figcaption>The work gets finished. The quote should get the same care.</figcaption>
+          </figure>
+        </section>
+
+        <section className="section promise" id="your-name">
+          <div className="wrap">
+            <p className="eyebrow">How We Protect Your Name</p>
+            <h2>This should feel like your shop, not a call center.</h2>
+            <p className="section-copy">
+              Your customers already trusted someone who showed up at the house. The
+              follow-up has to sound like that same company.
+            </p>
+            <div className="card-grid">
+              <article className="card">
+                <p className="card-index">01</p>
+                <h3>Your Voice, Your Approval</h3>
+                <p>
+                  Every message is approved by you in writing before a single customer hears
+                  from us.
+                </p>
+              </article>
+              <article className="card">
+                <p className="card-index">02</p>
+                <h3>Respectful, Human Follow-Through</h3>
+                <p>
+                  Helpful check-ins that answer questions on timing, financing, and options.
+                  Zero spam or high-pressure scripts.
+                </p>
+              </article>
+              <article className="card">
+                <p className="card-index">03</p>
+                <h3>Local Accountability</h3>
+                <p>
+                  Built right here in Madera and Fresno. You work directly with me—email{" "}
+                  <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a> or
+                  request a quick call, never a ticket queue.
+                </p>
+              </article>
+            </div>
+            <ul className="control-line">
+              <li>Contractor-owned CRM</li>
+              <li>Written template approval</li>
+              <li>TCPA &amp; A2P 10DLC compliant</li>
+              <li>Zero autodialers</li>
+            </ul>
+          </div>
+        </section>
+
+        <section className="section calc-section" id="roi-calculator">
+          <div className="wrap">
+            <p className="eyebrow brass">ROI Calculator</p>
+            <h2>What a conservative recovery rate is worth.</h2>
+            <p className="section-copy light">
+              Start with the defaults, then set them to your book. The math uses only the
+              three figures below.
+            </p>
+            <RoiCalculator />
+          </div>
+        </section>
+
+        <section className="section" id="how-it-works">
+          <div className="wrap">
+            <p className="eyebrow">How the 30-Day Pilot Works</p>
+            <h2>Three steps. Your brand. Your CRM.</h2>
+            <ol className="steps">
+              <li>
+                <span>1</span>
+                <div>
+                  <h3>Export the open book</h3>
+                  <p>
+                    Pull the last 90 days of open estimates from ServiceTitan, Housecall Pro,
+                    or Jobber. That list is the working set for the pilot.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span>2</span>
+                <div>
+                  <h3>Follow up under your name</h3>
+                  <p>
+                    Contractor-approved, compliant follow-up goes out under your company
+                    brand. Templates are reviewed in writing before anything is sent.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span>3</span>
+                <div>
+                  <h3>Read the weekly scorecard</h3>
+                  <p>
+                    Each week the owner scorecard shows the exact quotes revived and the
+                    dollars closed, so the pilot is judged on booked work.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section className="section pricing" id="pilot">
+          <div className="wrap">
+            <p className="eyebrow">Transparent Pricing</p>
+            <h2>Prove the desk before you retain it.</h2>
+            <div className="price-grid">
+              <article className="price-card featured">
+                <p className="card-index">30-Day Pilot</p>
+                <h3>$1,500 setup</h3>
+                <p className="price-or">or 10% of recovered revenue</p>
+                <ul>
+                  <li>Last 90 days of open estimates</li>
+                  <li>Follow-up under your company brand</li>
+                  <li>Weekly owner scorecard</li>
+                  <li>No ongoing retainer during the pilot</li>
+                </ul>
+                <a className="btn btn-brass" href="#contact">
+                  Start a 30-Day Pilot
+                </a>
+              </article>
+              <article className="price-card">
+                <p className="card-index">Ongoing Recovery Desk</p>
+                <h3>$3,500–$5,000</h3>
+                <p className="price-or">per month, once ROI is proven</p>
+                <ul>
+                  <li>Continued recovery on new unsold quotes</li>
+                  <li>Same approval and compliance controls</li>
+                  <li>Weekly scorecard for the owner</li>
+                  <li>Retainer starts only after the pilot</li>
+                </ul>
+                <a className="btn btn-ghost-dark" href="#contact">
+                  Request a Pilot
+                </a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="section contact" id="contact">
+          <div className="wrap contact-grid">
+            <div>
+              <p className="eyebrow">Pilot Request</p>
+              <h2>Put the last 90 days of estimates back to work.</h2>
+              <p className="section-copy">
+                Tell me the trade and the monthly open-quote volume. If the book fits, I will
+                outline the 30-day pilot and the export we need from your CRM.
+              </p>
+              <dl className="contact-facts">
+                <div>
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Web</dt>
+                  <dd>
+                    <a href="https://h1quoterecovery.com">https://h1quoterecovery.com</a>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Service area</dt>
+                  <dd>Fresno, Clovis, Madera, Visalia &amp; Bakersfield (Central Valley, CA)</dd>
+                </div>
+              </dl>
+            </div>
+            <PilotForm />
+          </div>
+        </section>
+      </main>
+
+      <footer className="site-footer">
+        <div className="wrap footer-inner">
+          <div className="footer-brand">
+            <img
+              className="brand-mark"
+              src="/images/brand/h1-mark-dark.svg"
+              alt=""
+              width={42}
+              height={38}
+            />
+            <p>H1 Quote Recovery · A division of Inaviator LLC · Fresno &amp; Central Valley, CA</p>
+          </div>
+          <p>
+            <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a>
+          </p>
+          <p className="photo-credit">
+            Photography by Mikael Blomkvist, Alena Darmel, and Elizabeth Tr. Armstrong on Pexels.
+          </p>
+        </div>
+      </footer>
+    </>
+  );
+}
