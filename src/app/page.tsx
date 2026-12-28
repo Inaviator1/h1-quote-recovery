@@ -97,10 +97,10 @@ export default function Home() {
           <div className="wrap founder-grid">
             <figure className="founder-portrait">
               <img
-                src="/images/london-founder-jet-v2.jpg"
+                src="/images/london-founder-jet.jpg"
                 alt="London Harrah smiling in pilot uniform beside a corporate jet"
                 width={1200}
-                height={1944}
+                height={1555}
               />
               <figcaption>London Harrah · Founder, H1 Quote Recovery · Madera &amp; Fresno, CA</figcaption>
             </figure>
