@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     siteName: "H1 Quote Recovery",
     images: [
       {
-        url: "/og-h1-mark.png",
+        url: "/og-h1-v2.png",
         width: 1200,
         height: 630,
         type: "image/png",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "H1 Quote Recovery",
-    images: ["/og-h1-mark.png"],
+    images: ["/og-h1-v2.png"],
   },
 };
 
