@@ -346,8 +346,15 @@ a {
   margin-top: 1.7rem;
 }
 
+.hero-founder {
+  margin: 1.05rem 0 0;
+  color: rgba(248, 247, 244, 0.88);
+  font-size: 1.02rem;
+  font-weight: 600;
+}
+
 .hero-meta {
-  margin-top: 1.3rem;
+  margin-top: 0.45rem;
   color: rgba(248, 247, 244, 0.62);
   font-size: 0.95rem;
 }
