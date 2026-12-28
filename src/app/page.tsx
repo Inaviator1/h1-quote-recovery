@@ -16,7 +16,7 @@ export default function Home() {
               <p className="eyebrow brass">Dead-Quote Recovery for High-Ticket Trades</p>
               <h1>Turn Dead Estimates Into Booked Jobs.</h1>
               <p className="lede">
-                You already drove out, took the measurements, and wrote an honest estimate. H1 Quote Recovery follows up on the 30- to 90-day quotes that went quiet, for $3M–$25M HVAC, roofing, pool, solar, and commercial electrical contractors. No extra ad spend. Just the second half of the job, handled by a Navy veteran and corporate jet pilot with a Master&apos;s in Professional Communication.
+                You already drove out, took the measurements, and wrote an honest estimate. H1 Quote Recovery follows up on the 30- to 90-day quotes that went quiet, for $3M–$25M HVAC, roofing, pool, solar, and commercial electrical contractors. No new ads. No new leads to buy. Just the second half of the job, handled by a Navy veteran and corporate jet pilot with a Master&apos;s in Professional Communication.
               </p>
               <div className="hero-actions">
                 <a className="btn btn-brass" href="#contact">
