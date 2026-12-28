@@ -49,17 +49,17 @@ export default function Home() {
               <p className="eyebrow">The Leak</p>
               <h2>Estimates go cold after Day 2. The lead budget does not.</h2>
               <p className="section-copy">
-                On a high-ticket trade book, $500k or more in estimates can sit unsold in a
+                For a high-ticket trade company, $500k or more in estimates can sit unsold in a
                 single month. The homeowner already heard the price. The follow-up stops, and
                 the company keeps paying for the next appointment.
               </p>
             </div>
             <figure className="story-photo compact">
               <img
-                src="/images/plans-detail.jpg"
-                alt="Hands reviewing a residential floor plan across a wooden table"
-                width={2200}
-                height={1467}
+                src="/images/hvac-condenser.jpg"
+                alt="Residential air conditioning condenser mounted on the exterior wall of a house"
+                width={2400}
+                height={1600}
               />
             </figure>
           </div>
@@ -94,6 +94,47 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section" id="how-it-works">
+          <div className="wrap">
+            <p className="eyebrow">How the 30-Day Pilot Works</p>
+            <h2>Three steps. Your brand. Your CRM.</h2>
+            <ol className="steps">
+              <li>
+                <span>1</span>
+                <div>
+                  <h3>Send us your open estimates</h3>
+                  <p>
+                    Pull the last 90 days of open estimates from ServiceTitan, Housecall Pro,
+                    or Jobber. That list is the working set for the pilot.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span>2</span>
+                <div>
+                  <h3>Follow up under your name</h3>
+                  <p>
+                    Contractor-approved, compliant follow-up goes out under your company
+                    brand. Templates are reviewed in writing before anything is sent. When a
+                    customer is ready to move forward, we pass that warm reply straight to
+                    your sales team to close.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span>3</span>
+                <div>
+                  <h3>Read the weekly scorecard</h3>
+                  <p>
+                    Each week the owner scorecard shows the exact quotes revived and the
+                    dollars closed, so the pilot is judged on booked work.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </section>
+
         <section className="section founder" id="founder-story">
           <div className="wrap founder-grid">
             <figure className="founder-portrait">
@@ -121,7 +162,7 @@ export default function Home() {
                 </p>
                 <p>
                   Great Central Valley trade owners spend real time driving out to homes,
-                  taking measurements and calculations, and writing honest estimates. Then 60–70% of those quotes
+                  taking measurements and calculations, and writing honest estimates. Then most of those quotes
                   quietly sit untouched, because the team is busy doing the actual work.
                 </p>
                 <p>
@@ -186,7 +227,7 @@ export default function Home() {
             <ul className="control-line">
               <li>Contractor-owned CRM</li>
               <li>Written template approval</li>
-              <li>TCPA &amp; A2P 10DLC compliant</li>
+              <li>Follows texting consent rules</li>
               <li>Zero autodialers</li>
             </ul>
           </div>
@@ -194,64 +235,25 @@ export default function Home() {
 
         <section className="section calc-section" id="roi-calculator">
           <div className="wrap">
-            <p className="eyebrow brass">ROI Calculator</p>
-            <h2>What a conservative recovery rate is worth.</h2>
+            <p className="eyebrow brass">Recovered Revenue Estimator</p>
+            <h2>See what your unsold quotes could be worth.</h2>
             <p className="section-copy light">
-              Start with the defaults, then set them to your book. The math uses only the
+              Start with the defaults, then set them to your numbers. The math uses only the
               three figures below.
             </p>
             <RoiCalculator />
           </div>
         </section>
 
-        <section className="section" id="how-it-works">
-          <div className="wrap">
-            <p className="eyebrow">How the 30-Day Pilot Works</p>
-            <h2>Three steps. Your brand. Your CRM.</h2>
-            <ol className="steps">
-              <li>
-                <span>1</span>
-                <div>
-                  <h3>Export the open book</h3>
-                  <p>
-                    Pull the last 90 days of open estimates from ServiceTitan, Housecall Pro,
-                    or Jobber. That list is the working set for the pilot.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <span>2</span>
-                <div>
-                  <h3>Follow up under your name</h3>
-                  <p>
-                    Contractor-approved, compliant follow-up goes out under your company
-                    brand. Templates are reviewed in writing before anything is sent.
-                  </p>
-                </div>
-              </li>
-              <li>
-                <span>3</span>
-                <div>
-                  <h3>Read the weekly scorecard</h3>
-                  <p>
-                    Each week the owner scorecard shows the exact quotes revived and the
-                    dollars closed, so the pilot is judged on booked work.
-                  </p>
-                </div>
-              </li>
-            </ol>
-          </div>
-        </section>
-
         <section className="section pricing" id="pilot">
           <div className="wrap">
             <p className="eyebrow">Transparent Pricing</p>
-            <h2>Prove the desk before you retain it.</h2>
+            <h2>Try us for 30 days before you commit.</h2>
             <div className="price-grid">
               <article className="price-card featured">
                 <p className="card-index">30-Day Pilot</p>
-                <h3>$1,500 setup</h3>
-                <p className="price-or">or 10% of recovered revenue</p>
+                <h3>$1,500 pilot</h3>
+                <p className="price-or">credited toward month one if you stay</p>
                 <ul>
                   <li>Last 90 days of open estimates</li>
                   <li>Follow-up under your company brand</li>
@@ -264,8 +266,8 @@ export default function Home() {
               </article>
               <article className="price-card">
                 <p className="card-index">Ongoing Recovery Desk</p>
-                <h3>$3,500–$5,000</h3>
-                <p className="price-or">per month, once ROI is proven</p>
+                <h3>$3,000</h3>
+                <p className="price-or">per month + 5% of recovered revenue</p>
                 <ul>
                   <li>Continued recovery on new unsold quotes</li>
                   <li>Same approval and compliance controls</li>
@@ -286,7 +288,7 @@ export default function Home() {
               <p className="eyebrow">Pilot Request</p>
               <h2>Put the last 90 days of estimates back to work.</h2>
               <p className="section-copy">
-                Tell me the trade and the monthly open-quote volume. If the book fits, I will
+                Tell me the trade and the monthly open-quote volume. If your numbers fit, I will
                 outline the 30-day pilot and the export we need from your CRM.
               </p>
               <dl className="contact-facts">
@@ -329,7 +331,7 @@ export default function Home() {
             <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a>
           </p>
           <p className="photo-credit">
-            Photography by Mikael Blomkvist, Alena Darmel, and Elizabeth Tr. Armstrong on Pexels.
+            Photography by Anete Lusina, Erik Mclean, and Elizabeth Tr. Armstrong on Pexels.
           </p>
         </div>
       </footer>

@@ -54,7 +54,7 @@ export function RoiCalculator() {
         />
         <CalcField
           id="rate"
-          label="Conservative Recovery Rate"
+          label="Recovery Rate"
           value={rate}
           min={2}
           max={20}

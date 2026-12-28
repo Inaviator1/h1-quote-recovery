@@ -4,7 +4,7 @@ import { useState } from "react";
 
 const LINKS = [
   { href: "#how-it-works", label: "How It Works" },
-  { href: "#roi-calculator", label: "ROI Calculator" },
+  { href: "#roi-calculator", label: "Estimator" },
   { href: "#pilot", label: "30-Day Pilot" },
   { href: "#contact", label: "Contact" },
 ];
