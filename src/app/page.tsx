@@ -318,10 +318,10 @@ export default function Home() {
           <div className="footer-brand">
             <img
               className="brand-mark"
-              src="/images/brand/h1-mark-dark.svg"
+              src="/images/brand/h1-mark-dark-v2.svg"
               alt=""
-              width={42}
-              height={38}
+              width={238}
+              height={277}
             />
             <p>H1 Quote Recovery · A division of Inaviator LLC · Fresno &amp; Central Valley, CA</p>
           </div>

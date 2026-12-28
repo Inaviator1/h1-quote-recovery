@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     siteName: "H1 Quote Recovery",
     images: [
       {
-        url: "/og-h1-v2.png",
+        url: "/og-h1-v3.png",
         width: 1200,
         height: 630,
         type: "image/png",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "H1 Quote Recovery",
-    images: ["/og-h1-v2.png"],
+    images: ["/og-h1-v3.png"],
   },
 };
 
@@ -55,8 +55,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="icon" type="image/svg+xml" href="/images/brand/h1-mark-light.svg" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="icon" type="image/svg+xml" href="/images/brand/h1-mark-light-v2.svg" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon-v2.png" />
       </head>
       <body className={`${newsreader.variable} ${sourceSans.variable}`}>{children}</body>
     </html>

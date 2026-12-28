@@ -18,10 +18,10 @@ export function SiteHeader() {
         <a className="brand" href="#top" onClick={() => setOpen(false)}>
           <img
             className="brand-mark"
-            src="/images/brand/h1-mark-dark.svg"
+            src="/images/brand/h1-mark-dark-v2.svg"
             alt=""
-            width={42}
-            height={38}
+            width={238}
+            height={277}
           />
           <span className="brand-name">H1 Quote Recovery</span>
         </a>
