@@ -97,8 +97,8 @@ export default function Home() {
           <div className="wrap founder-grid">
             <figure className="founder-portrait">
               <img
-                src="/images/london-founder.jpg"
-                alt="London Harrah smiling in an aircraft cockpit, wearing a headset"
+                src="/images/london-founder-jet.jpg"
+                alt="London Harrah smiling in pilot uniform beside a corporate jet"
                 width={1200}
                 height={1555}
               />
