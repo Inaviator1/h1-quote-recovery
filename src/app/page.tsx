@@ -38,7 +38,7 @@ export default function Home() {
                 width={2000}
                 height={1500}
               />
-              <figcaption>The estimate is only half the work. The follow-through is the other half.</figcaption>
+              <figcaption>You did the work on that estimate. Don’t let it go to waste.</figcaption>
             </figure>
           </div>
         </section>
