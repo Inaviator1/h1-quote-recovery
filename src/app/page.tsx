@@ -33,10 +33,10 @@ export default function Home() {
             </div>
             <figure className="hero-photo">
               <img
-                src="/images/hero-estimate-desk.jpg"
-                alt="Architectural floor plan on a wooden desk with a tape measure and pen"
-                width={2400}
-                height={1602}
+                src="/images/hero-construction-framing.jpg"
+                alt="Construction crew framing the inside of a house under construction"
+                width={2000}
+                height={1500}
               />
               <figcaption>The estimate is only half the work. The follow-through is the other half.</figcaption>
             </figure>
@@ -56,10 +56,10 @@ export default function Home() {
             </div>
             <figure className="story-photo compact">
               <img
-                src="/images/solar-roof-home.jpg"
-                alt="Solar panels on the tile roof of a hillside home"
-                width={2000}
-                height={1250}
+                src="/images/plans-detail.jpg"
+                alt="Hands reviewing a residential floor plan across a wooden table"
+                width={2200}
+                height={1467}
               />
             </figure>
           </div>
@@ -331,7 +331,7 @@ export default function Home() {
             <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a>
           </p>
           <p className="photo-credit">
-            Photography by Anete Lusina, Robert So, and Elizabeth Tr. Armstrong on Pexels.
+            Photography by Brett Rogers, Alena Darmel, and Elizabeth Tr. Armstrong on Pexels.
           </p>
         </div>
       </footer>
