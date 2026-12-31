@@ -279,7 +279,7 @@ export default function Home() {
                   <li>Weekly Friday scorecard</li>
                 </ul>
                 <a className="btn btn-ghost-dark" href="#contact">
-                  Book a Fit Call
+                  Book with H1
                 </a>
               </article>
               <article className="price-card">
