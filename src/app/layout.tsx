@@ -20,14 +20,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "H1 Quote Recovery | Dead-Quote Recovery for High-Ticket Trades",
   description:
-    "H1 Quote Recovery recovers 30- to 90-day unsold estimates for $3M–$25M HVAC, roofing, pool, solar, and commercial electrical contractors in California’s Central Valley.",
+    "H1 Quote Recovery follows up on the estimates that went quiet for busy contractors who sell big-ticket work, from HVAC and roofing to pools, solar, and electrical, in California’s Central Valley.",
   alternates: {
     canonical: siteUrl,
   },
   openGraph: {
     title: "H1 Quote Recovery",
     description:
-      "H1 Quote Recovery recovers 30- to 90-day unsold estimates for $3M–$25M HVAC, roofing, pool, solar, and commercial electrical contractors in California’s Central Valley.",
+      "H1 Quote Recovery follows up on the estimates that went quiet for busy contractors who sell big-ticket work, from HVAC and roofing to pools, solar, and electrical, in California’s Central Valley.",
     url: siteUrl,
     siteName: "H1 Quote Recovery",
     images: [
