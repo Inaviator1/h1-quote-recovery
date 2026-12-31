@@ -47,11 +47,12 @@ export default function Home() {
           <div className="wrap leak-grid">
             <div>
               <p className="eyebrow">The Leak</p>
-              <h2>Estimates go cold after Day 2. The lead budget does not.</h2>
+              <h2>You did the hard part. Then the phones got busy.</h2>
               <p className="section-copy">
-                For a high-ticket trade company, $500k or more in estimates can sit unsold in a
-                single month. The homeowner already heard the price. The follow-up stops, and
-                the company keeps paying for the next appointment.
+                Your estimator drove out, measured, priced it right, and sat at the kitchen
+                table. The homeowner said, “Let us think about it.” Then a crew called in
+                short, a rush job came in, and that estimate slid down the list. It happens in
+                every busy shop. It isn’t a people problem. Nobody owns the follow-up.
               </p>
             </div>
             <figure className="story-photo compact">
@@ -67,27 +68,29 @@ export default function Home() {
             <div className="card-grid">
               <article className="card">
                 <p className="card-index">01</p>
-                <h3>The second conversation never happens</h3>
+                <h3>“We’ll think about it” turns into silence</h3>
                 <p>
-                  After the estimate leaves the driveway, most shops move on to the next
-                  install. By day 30 the quote is treated as lost, even when the job is still
-                  open.
+                  Most homeowners who stall haven’t said no. They’re comparing bids, waiting
+                  on a spouse, or sorting out financing. The contractor who follows up with a
+                  clear answer is often the one who gets the job.
                 </p>
               </article>
               <article className="card">
                 <p className="card-index">02</p>
-                <h3>New leads get the money</h3>
+                <h3>You already paid for that estimate</h3>
                 <p>
-                  Owners keep funding fresh appointments while a month of written estimates
-                  sits in the CRM with no owner, no cadence, and no close date.
+                  The marketing, the drive time, and the hours of measuring and pricing are
+                  already spent. An estimate nobody follows up on is money you paid for and
+                  never collected, while the budget keeps going to new leads.
                 </p>
               </article>
               <article className="card">
                 <p className="card-index">03</p>
-                <h3>Nobody is scored on revival</h3>
+                <h3>Nobody sees it until the month comes up short</h3>
                 <p>
-                  The office is measured on booked calls and installs. Dead quotes have no
-                  weekly number, so the leak stays invisible until the month is already short.
+                  Your office is measured on calls answered and jobs scheduled. Old estimates
+                  don’t have a number on the board, so they get missed until revenue falls
+                  behind.
                 </p>
               </article>
             </div>
@@ -144,7 +147,7 @@ export default function Home() {
                 width={1200}
                 height={1555}
               />
-              <figcaption>London Harrah · Founder, H1 Quote Recovery · Madera &amp; Fresno, CA</figcaption>
+              <figcaption>London Harrah · Founder, H1 Quote Recovery · Fresno, CA</figcaption>
             </figure>
             <div>
               <p className="eyebrow">Why I Built H1 Quote Recovery</p>
@@ -218,7 +221,7 @@ export default function Home() {
                 <p className="card-index">03</p>
                 <h3>Local Accountability</h3>
                 <p>
-                  Built right here in Madera and Fresno. You work directly with me—email{" "}
+                  Built right here in Fresno. You work directly with me—email{" "}
                   <a href="mailto:london@h1quoterecovery.com">london@h1quoterecovery.com</a> or
                   request a quick call, never a ticket queue.
                 </p>
