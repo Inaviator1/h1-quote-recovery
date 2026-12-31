@@ -18,14 +18,14 @@ const siteUrl = "https://h1quoterecovery.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "H1 Quote Recovery | Dead-Quote Recovery for High-Ticket Trades",
+  title: "H1 Quote Recovery | Estimate Follow-Up for Growing Contractors",
   description:
     "H1 Quote Recovery follows up on the estimates that went quiet for busy contractors who sell big-ticket work, from HVAC and roofing to pools, solar, and electrical, in California’s Central Valley.",
   alternates: {
     canonical: siteUrl,
   },
   openGraph: {
-    title: "H1 Quote Recovery",
+    title: "H1 Quote Recovery | Estimate Follow-Up for Growing Contractors",
     description:
       "H1 Quote Recovery follows up on the estimates that went quiet for busy contractors who sell big-ticket work, from HVAC and roofing to pools, solar, and electrical, in California’s Central Valley.",
     url: siteUrl,
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "H1 Quote Recovery",
+    title: "H1 Quote Recovery | Estimate Follow-Up for Growing Contractors",
     images: ["/og-h1-v3.png"],
   },
 };

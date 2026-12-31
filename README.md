@@ -1,6 +1,6 @@
 # H1 Quote Recovery
 
-One-page marketing site for H1 Quote Recovery, a division of Inaviator LLC. Dead-quote recovery for high-ticket trades in California’s Central Valley.
+One-page marketing site for H1 Quote Recovery, a division of Inaviator LLC. Estimate follow-up for growing contractors in California’s Central Valley.
 
 This project is a Next.js static export, intended to be deployed as a [Render Static Site](https://render.com/docs/static-sites).
 
