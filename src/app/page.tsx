@@ -279,18 +279,33 @@ export default function Home() {
                   <li>Weekly Friday scorecard</li>
                 </ul>
                 <a className="btn btn-ghost-dark" href="#contact">
-                  Request a Pilot
+                  Book a Fit Call
                 </a>
               </article>
               <article className="price-card">
                 <p className="card-index">Setup &amp; Handoff</p>
-                <h3>$2,500–$5,000</h3>
-                <p className="price-or">one-time</p>
-                <ul>
-                  <li>We install the follow-up cadence and scripts in your system</li>
-                  <li>We train your office person</li>
-                  <li>Optional $500/month to keep the weekly scorecard and monthly owner check-in</li>
-                </ul>
+                <div className="price-packages">
+                  <div className="price-package">
+                    <h3>$2,500</h3>
+                    <p className="price-or">Standard Setup — one-time</p>
+                    <p>
+                      One location and one estimating system. We install the follow-up schedule
+                      and scripts and train one office person.
+                    </p>
+                  </div>
+                  <div className="price-package">
+                    <h3>$5,000</h3>
+                    <p className="price-or">Multi-Location Setup — one-time</p>
+                    <p>
+                      Several locations, salespeople, or trades, or estimates spread across
+                      systems. We train up to three people and include 30 days of support.
+                    </p>
+                  </div>
+                </div>
+                <p className="price-note">
+                  Optional $500/month to keep the weekly scorecard and a monthly owner check-in
+                  going.
+                </p>
                 <a className="btn btn-ghost-dark" href="#contact">
                   Request Setup
                 </a>

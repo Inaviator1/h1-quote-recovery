@@ -674,9 +674,43 @@ a {
   box-shadow: inset 0 3px 0 var(--brass);
 }
 
+.price-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
 .price-card h3 {
   font-size: clamp(1.7rem, 2.2vw, 2.3rem);
   overflow-wrap: anywhere;
+}
+
+.price-card .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.price-packages {
+  display: grid;
+  gap: 0.95rem;
+  margin-bottom: 0.95rem;
+}
+
+.price-package h3 {
+  margin-bottom: 0.2rem;
+}
+
+.price-package .price-or {
+  margin-bottom: 0.35rem;
+}
+
+.price-package p,
+.price-note {
+  color: var(--ink);
+}
+
+.price-note {
+  margin-bottom: 1.2rem;
 }
 
 .price-or {
