@@ -249,16 +249,18 @@ export default function Home() {
           <div className="wrap">
             <p className="eyebrow">Transparent Pricing</p>
             <h2>Try us for 30 days before you commit.</h2>
+            <p className="section-copy">
+              Recovered revenue counts only jobs you confirm were sold on the Friday scorecard.
+            </p>
             <div className="price-grid">
               <article className="price-card featured">
-                <p className="card-index">30-Day Pilot</p>
-                <h3>$1,500 pilot</h3>
-                <p className="price-or">credited toward month one if you stay</p>
+                <p className="card-index">30-Day Backlog Sweep · Where most start</p>
+                <h3>$1,500</h3>
+                <p className="price-or">+ 10% of confirmed recovered jobs during the 30 days</p>
                 <ul>
-                  <li>Last 90 days of open estimates</li>
-                  <li>Follow-up under your company brand</li>
-                  <li>Weekly owner scorecard</li>
-                  <li>No ongoing retainer during the pilot</li>
+                  <li>The pilot: we work your open estimates for 30 days</li>
+                  <li>$1,500 credited toward month one if you continue with the Recovery Desk</li>
+                  <li>Weekly Friday scorecard</li>
                 </ul>
                 <a className="btn btn-brass" href="#contact">
                   Start a 30-Day Pilot
@@ -267,15 +269,27 @@ export default function Home() {
               <article className="price-card">
                 <p className="card-index">Ongoing Recovery Desk</p>
                 <h3>$3,000</h3>
-                <p className="price-or">per month + 5% of recovered revenue</p>
+                <p className="price-or">per month + 5% of recovered revenue, month to month</p>
                 <ul>
                   <li>Continued recovery on new unsold quotes</li>
                   <li>Same approval and compliance controls</li>
-                  <li>Weekly scorecard for the owner</li>
-                  <li>Retainer starts only after the pilot</li>
+                  <li>Weekly Friday scorecard</li>
                 </ul>
                 <a className="btn btn-ghost-dark" href="#contact">
                   Request a Pilot
+                </a>
+              </article>
+              <article className="price-card">
+                <p className="card-index">Setup &amp; Handoff</p>
+                <h3>$2,500–$5,000</h3>
+                <p className="price-or">one-time</p>
+                <ul>
+                  <li>We install the follow-up cadence and scripts in your system</li>
+                  <li>We train your office person</li>
+                  <li>Optional $500/month to keep the weekly scorecard and monthly owner check-in</li>
+                </ul>
+                <a className="btn btn-ghost-dark" href="#contact">
+                  Request Setup
                 </a>
               </article>
             </div>
@@ -289,7 +303,7 @@ export default function Home() {
               <h2>Put the last 90 days of estimates back to work.</h2>
               <p className="section-copy">
                 Tell me the trade and the monthly open-quote volume. If your numbers fit, I will
-                outline the 30-day pilot and the export we need from your CRM.
+                outline which offer fits and the export we need from your CRM.
               </p>
               <dl className="contact-facts">
                 <div>

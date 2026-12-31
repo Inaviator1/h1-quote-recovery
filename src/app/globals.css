@@ -675,7 +675,8 @@ a {
 }
 
 .price-card h3 {
-  font-size: 2.3rem;
+  font-size: clamp(1.7rem, 2.2vw, 2.3rem);
+  overflow-wrap: anywhere;
 }
 
 .price-or {
@@ -837,7 +838,6 @@ a {
 
 @media (min-width: 760px) {
   .card-grid,
-  .price-grid,
   .calc,
   .form-grid {
     grid-template-columns: 1fr 1fr;
@@ -876,7 +876,8 @@ a {
     width: 100%;
   }
 
-  .card-grid {
+  .card-grid,
+  .price-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 

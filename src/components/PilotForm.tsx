@@ -119,8 +119,8 @@ export function PilotForm() {
         <p className="eyebrow">Request received</p>
         <h3>We have your pilot request.</h3>
         <p>
-          London Harrah will follow up to review your open estimates and confirm whether a
-          30-day pilot is a fit. If you want to reach him now, email directly.
+          London Harrah will follow up to review your open estimates and confirm which offer
+          is a fit. If you want to reach him now, email directly.
         </p>
         <div className="confirm-actions">
           <a className="btn btn-brass" href={`mailto:${CONTACT_EMAIL}`}>
